@@ -1,0 +1,14 @@
+[tool.pylint.MASTER]
+disable = C0114,  # missing-module-docstring
+         C0115,  # missing-class-docstring
+         C0116,  # missing-function-docstring
+         R0903   # too-few-public-methods
+
+[tool.pylint.FORMAT]
+max-line-length = 88
+
+[tool.pylint.REPORTS]
+reports = no
+
+[tool.pylint.BASIC]
+good-names = i,j,x,y,z,_,id,db
